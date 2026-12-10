@@ -146,3 +146,71 @@ public class Main {
     }
 }
 
+butterfly pattern
+*        *
+**      **
+***    ***
+****  **** 
+**********
+****  ****
+***    ***
+**      **
+*        *
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner obj = new Scanner(System.in);
+
+        int n = obj.nextInt();
+        int row, col;
+
+        // Upper half
+        for (row = 1; row <= n; row++) {
+
+            // Left stars
+            for (col = 1; col <= row; col++) {
+                System.out.print("*");
+            }
+
+            // Middle spaces
+            for (col = 1; col <= 2 * (n - row); col++) {
+                System.out.print(" ");
+            }
+
+            // Right stars
+            for (col = 1; col <= row; col++) {
+                System.out.print("*");
+            }
+
+            System.out.println();
+        }
+
+        // Lower half
+        for (row = n - 1; row >= 1; row--) {
+
+            // Left stars
+            for (col = 1; col <= row; col++) {
+                System.out.print("*");
+            }
+
+            // Middle spaces
+            for (col = 1; col <= 2 * (n - row); col++) {
+                System.out.print(" ");
+            }
+
+            // Right stars
+            for (col = 1; col <= row; col++) {
+                System.out.print("*");
+            }
+
+            System.out.println();
+        }
+
+        obj.close();
+    }
+}
+
+
