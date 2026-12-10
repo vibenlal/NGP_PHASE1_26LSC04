@@ -51,3 +51,39 @@ public class Main {
 }  
 
 3. get the two value from the user  and check the starting range and ending to check the available prime number in that set of value 
+4. armstrong number
+     
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner obj = new Scanner(System.in);
+
+        int n = obj.nextInt(); // 153
+        int temp = n, c = 0, sum = 0, d;
+
+        // Count the number of digits
+        while (n != 0) {
+            n = n / 10;
+            c++;
+        }
+
+        n = temp;
+
+        // Calculate Armstrong number
+        while (n != 0) {
+            d = n % 10;
+            sum = sum + (int)Math.pow(d, c);
+            n = n / 10;
+        }
+
+        if (sum == temp)
+            System.out.print("Armstrong Number");
+        else
+            System.out.print("Not an Armstrong Number");
+
+        obj.close();
+    }
+}
+
