@@ -1,1 +1,53 @@
+1. count the number of digits
+import java.util.*;
 
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner obj = new Scanner(System.in);
+
+        int n = obj.nextInt();
+        int c = 0;
+
+        while (n != 0) {
+            int d = n % 10;
+
+            if (d == 2 || d == 3 || d == 5 || d == 7) {
+                c++;
+            }
+
+            n = n / 10;
+        }
+
+        System.out.print(c);
+        obj.close();
+    }
+}
+
+2.prime number or not.
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner obj = new Scanner(System.in);
+
+        int n = obj.nextInt();//100
+       int c=0;
+       if(n<=1)
+       return;
+       for(int i=2;i<=n/2;i++)
+        {
+            if(n%i==0)
+            {c++;
+        }
+
+        System.out.print("Not a Prime Number");
+        break;
+        }
+        if(c==0)
+        System.out.print(" Prime Number");
+    }
+}  
+
+3. get the two value from the user  and check the starting range and ending to check the available prime number in that set of value 
