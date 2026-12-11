@@ -140,3 +140,91 @@ public class Main {
 }
 
 reverse
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner obj = new Scanner(System.in);
+
+        int n = obj.nextInt();
+        int arr[] = new int[n];
+
+        // Get array elements
+        for (int i = 0; i < n; i++) {
+            arr[i] = obj.nextInt();
+        }
+
+        // Reverse the array
+        for (int i = n - 1; i >= 0; i--) {
+            System.out.print(arr[i] + " ");
+        }
+
+        obj.close();
+    }
+}
+
+divisible by 3
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner obj = new Scanner(System.in);
+
+        int n = obj.nextInt();
+        int arr[] = new int[n];
+
+        int sum = 0, count = 0;
+
+        for (int i = 0; i < n; i++) {
+            arr[i] = obj.nextInt();
+        }
+
+        for (int i = 0; i < n; i++) {
+
+            if (arr[i] % 2 == 0 && arr[i] % 3 == 0) {
+                System.out.print(arr[i] + " ");
+                sum = sum + arr[i];
+                count++;
+            }
+        }
+
+        if (count > 0) {
+            double avg = (double) sum / count;
+            System.out.printf("\n%.2f", avg);
+        }
+        else {
+            System.out.println("No matching numbers");
+        }
+
+        obj.close();
+    }
+}
+import java.util.Scanner;
+public class Main 
+{
+    public static void main(String[] args) {
+    Scanner obj = new Scanner(System.in);
+        int n = obj.nextInt();
+        int arr[] = new int[n];
+        int sum=0,c=0;
+            for (int i = 0; i < n; i++) 
+            arr[i] = obj.nextInt();
+           if((arr[i]%2==0)&&(arr[i]%3==0))
+           {
+               sum=sum+arr[i];
+               c++;
+           }
+    }
+    float ans=(float)sum/c;
+           }
+            system.out.printf("%.2f",ans);
+    }
+}
+***********************************--------------------------------*****************************************----------------------------------------------------------
+
+
+
