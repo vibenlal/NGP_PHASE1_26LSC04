@@ -1,1 +1,26 @@
+  missing element:
+
+
+5
+1 4 3 5        2
+import java.util.*;
+class main {
+    public static void main (String[] args) {
+        scanner obj=new Scanner(system.in);
+        int n=obj.nextint();
+        int arr[]=new int [n-1];
+        int sum=0,i;
+        for(i=0;i<n;i++)
+        {arr[i]=obj.nextInt();
+        sum+=arr[i];
+     }
+     int ans=n*(n+1)/2;
+     System.out.print("Missing Number :"+(ans-sum");
+    }
+}
+
+
+5 
+2 3 2 4 3
+
 
