@@ -231,6 +231,59 @@ public class Main {
         scanner.close();
     }
 }
+******************************************----------------------------------------------************************************************___________________
+string buffer and string builder:
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        String s1= obj.nextLine();
+        String s2= obj.nextLine();
+        StringBuilder obj1=new StringBuilder(s1);
+        obj1.append (s2);
+        System.out.print(obj1);
+        
+    }
+}
+delete
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        String s= obj.nextLine();
+       int st=obj.nextInt();
+       int e=obj.nextInt();
+        StringBuilder obj1=new StringBuilder(s);
+        obj1.delete (st,e);
+        System.out.print(obj1);
+        
+    }
+}
+specific index from the string :
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        String s = obj.nextLine();
+        int idx = obj.nextInt();
+
+        if (idx >= 0 && idx < s.length()) {
+            char ch = s.charAt(idx);
+            StringBuilder obj1 = new StringBuilder(s);
+            obj1.deleteCharAt(idx);
+
+            System.out.println("Character at index " + idx + ": " + ch);
+            System.out.println("String after deleting index " + idx + ": " + obj1);
+        } else {
+            System.out.println("Invalid index");
+        }
+    }
+}
+
 
 
 
