@@ -1,1 +1,52 @@
 STRINGS
+
+
+get the string input from the user
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s=obj.nextline();
+	    System.out.print(s);
+		
+}
+}
+
+
+types:
+
+2 strcpy() string copy
+syntax:
+
+strcpy(destination,source)
+
+3strncpy()-copy N charecter
+syntax
+strncpy(destination,source,n)
+
+4 strcat() concatenate
+strcat(destination , source)
+
+5 strncat() n charecter
+
+syntax
+
+strncat(destination,source,n)
+
+6 strcmp() compare
+syntax:
+strcmp(s1,s2)
+return value:
+0 ->equal
+.<0-> first string is smaller
+
+7. strncmp() compare n char
+strncmp(s1,s2,n)
+
+8.strchr() find first occurrence
+
+syntax:
+strchr(stringname char)
+
+9. 
