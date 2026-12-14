@@ -1,1 +1,236 @@
 
+STRINGS
+
+
+get the string input from the user
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s=obj.nextline();
+	    System.out.print(s);
+		
+}
+}
+
+
+types:
+
+2 strcpy() string copy
+syntax:
+
+strcpy(destination,source)
+
+3strncpy()-copy N charecter
+syntax
+strncpy(destination,source,n)
+
+4 strcat() concatenate
+strcat(destination , source)
+
+5 strncat() n charecter
+
+syntax
+
+strncat(destination,source,n)
+
+6 strcmp() compare
+syntax:
+strcmp(s1,s2)
+return value:
+0 ->equal
+.<0-> first string is smaller
+
+7. strncmp() compare n char
+strncmp(s1,s2,n)
+
+8.strchr() find first occurrence
+
+syntax:
+strchr(stringname char)
+
+no of char in given string:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s=obj.nextline();
+	    int c=0;
+	    for(char ch:s.toCharArray())
+       c++;
+       
+	    System.out.print(c);
+	}
+}
+no of words present in the string:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s = obj.nextLine().trim();
+	    int w=0;
+	    for(char ch:s.toCharArray()) {
+	        if(ch==' ')
+	        w++;
+	    }
+	      System.out.print("No of words :"+(w+1));
+	}
+}
+vowels:
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        String s = obj.nextLine();
+        int c = 0;
+
+        for (char ch : s.toCharArray()) {
+            char lower = Character.toLowerCase(ch);
+            if (lower == 'a' || lower == 'e' || lower == 'i' || lower == 'o' || lower == 'u') {
+                c++;
+            }
+        }
+
+        System.out.print("vowels count :" + c);
+        obj.close();
+    }
+}
+
+upper to lowercase:
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        String s = obj.nextLine();
+        for (char ch : s.toCharArray()) 
+        {
+            ch=(char)(ch-32);
+            System.out.print(ch);
+        }
+    }
+    
+}
+toggle the striimport java.util.*;
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        String s = obj.nextLine();
+
+        for (char ch : s.toCharArray()) {
+            if (ch >= 'A' && ch <= 'Z') {
+                System.out.print((char) (ch + 32));
+            } else if (ch >= 'a' && ch <= 'z') {
+                System.out.print((char) (ch - 32));
+            } else {
+                System.out.print(ch);
+            }
+        }
+
+        obj.close();
+    }
+}    
+  reverse the string:
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        String x = scanner.next(); 
+
+        String rev = ""; 
+        for (int i = 0; i < x.length(); i++) {
+            char ch = x.charAt(i); 
+            rev = ch + rev;
+        }
+
+        System.out.println(rev);
+        scanner.close();
+    }
+}
+
+string aa duplicate element :
+
+
+print frequence :
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        if (!scanner.hasNextLine()) {
+            scanner.close();
+            return;
+        }
+
+        String s = scanner.nextLine();
+        int[] arr = new int[256];
+
+        for (char ch : s.toCharArray()) {
+            if (ch < 256) {
+                arr[ch]++;
+            }
+        }
+
+        // Prints in ASCII order on one line (e.g., A4b4c4)
+        for (int i = 0; i < 256; i++) {
+            if (arr[i] > 0) {
+                System.out.print((char) i + "" + arr[i]);
+            }
+        }
+        System.out.println();
+
+        scanner.close();
+    }
+}
+
+palindrome
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static boolean isPalindrome(String s) {
+        if (s == null) {
+            return false;
+        }
+
+        int left = 0;
+        int right = s.length() - 1;
+
+        while (left < right) {
+            if (s.charAt(left) != s.charAt(right)) {
+                return false;
+            }
+            left++;
+            right--;
+        }
+
+        return true;
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        if (scanner.hasNext()) {
+            String input = scanner.next();
+            if (isPalindrome(input)) {
+                System.out.println("palindrome");
+            } else {
+                System.out.println("not palindrome");
+            }
+        }
+        scanner.close();
+    }
+}
+
+
+
