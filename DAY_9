@@ -1,1 +1,119 @@
+constructors:
+
+default:
+public class Main
+{
+    int rollno;
+    String name;
+    Main()
+    {
+        System.out.print(rollno+" "+name);
+    }
+    
+	public static void main(String[] args) {
+		Main obj=new Main();
+	}
+}
+
+parameterised constructor
+public class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n)
+    {
+        this.rollno=r;
+        this.name=n;
+        System.out.print(rollno+" "+name);
+    }
+    
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int r=obj.nextInt();
+	    String n=obj.nextLine();
+		Main obj=new Main(r,n);
+	}
+}
+
+copy:
+import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n)
+    {
+        this.rollno=r;
+        this.name=n;
+        
+    }
+    Main(Main obj1)
+    {
+        obj1.rollno=49;
+        obj1.name="Sanjay";
+    }
+     void display()
+     {
+         System.out.print(rollno+" "+name);
+     }
+    
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int r=obj.nextInt();
+	    String n=obj.nextLine();
+		Main obj1=new Main(r,n);
+	}
+}
+
+area of rectangle
+import java.util.*;
+
+public class Main {
+    int len;
+    int brd;
+
+    Main(int l, int b) {
+        this.len = l;
+        this.brd = b;
+    }
+
+    void area() {
+        System.out.print("Area : " + (len * brd));
+    }
+
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int l = obj.nextInt();
+        int b = obj.nextInt();
+
+        Main obj1 = new Main(l, b);
+        obj1.area();
+        obj.close();
+    }
+}
+Simple interst
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Principal (P): ");
+        double p = sc.nextDouble();
+
+        System.out.print("Enter Rate of Interest (R): ");
+        double r = sc.nextDouble();
+
+        System.out.print("Enter Time in years (T): ");
+        double t = sc.nextDouble();
+
+        double simpleInterest = (p * r * t) / 100.0;
+        double totalAmount = p + simpleInterest;
+
+        System.out.println("Simple Interest: " + simpleInterest);
+        System.out.println("Total Amount: " + totalAmount);
+
+        sc.close();
+    }
+}
 
