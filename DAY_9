@@ -117,3 +117,32 @@ public class Main {
     }
 }
 
+square and qube of the number
+import java.util.Scanner;
+
+public class Main {
+    int num;
+
+    Main(int n) {
+        this.num = n;
+    }
+
+    void square() {
+        System.out.println("Square : " + (num * num));
+    }
+
+    void cube() {
+        System.out.println("Cube : " + (num * num * num));
+    }
+
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int n = obj.nextInt();
+
+        Main obj1 = new Main(n);
+        obj1.square();
+        obj1.cube();
+        obj.close();
+    }
+}
