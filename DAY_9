@@ -146,3 +146,51 @@ public class Main {
         obj.close();
     }
 }
+******************************************************-----------------------------------------------------***********************************************
+methodsL:
+1.method with no args & no return type
+returntype methodname(datatype variablename) //methoddefinition
+{
+// set of all statements
+}
+public static void main([]){
+methodname();//method calling
+}
+2  method with  args & no return type
+returntype methodname() //methoddefinition
+{
+// set of all statements
+}
+public static void main([]){
+methodname(parameters);//method calling
+}
+3method with no args & no return type
+returntype methodname(datatype variablename) //methoddefinition
+{
+// set of all statements
+}
+public static void main([]){
+methodname();//method calling
+}
+3  method with no args &  return type
+returntype methodname() //methoddefinition
+{
+// set of all statements
+return variablename;
+}
+public static void main([]){
+datatype variablename=methodname();//method calling
+
+4  method with  args &  return type
+returntype methodname() //methoddefinition
+{
+// set of all statements
+return variablename;
+}
+public static void main([]){
+datatype variablename=methodname(parameter);//method calling
+
+perfect square or not
+
+
+
