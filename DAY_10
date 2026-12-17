@@ -253,3 +253,42 @@ class Main
     }
 }
 
+
+super key word:
+class A {
+    int a = 10;
+
+    A() {
+        System.out.println("Super class constructor");
+    }
+
+    void display() {
+        System.out.println("Super class");
+    }
+}
+
+class B extends A {
+    int a = 15;
+
+    B() {
+        super();
+        System.out.println("Sub class constructor");
+    }
+
+    void display() {
+        System.out.println("Sub class display method");
+        System.out.println("Subclass variable: " + a);
+        System.out.println("Superclass variable: " + super.a);
+        super.display();
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        B obj = new B();
+
+        obj.display();
+    }
+}
+
