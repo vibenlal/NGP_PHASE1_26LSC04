@@ -1,1 +1,16 @@
-
+POLIMORPHISM:
+"one thing many forms": the small call behaves differently depending on the situation
+real word example an online shoping payment
+polimorphism
+  /            /
+/              /
+               \ 
+ /                
+/
+compile time        runtime 
+RUN TIME (OVERRIDING)
+COMPILE TIME {OVERLOADING)
+    3 TYPES LOAD
+      1.NO.OF PARAMETERS
+      2.DIFFTERT TYPES OF PARAMETERS
+      3.MODAL OF Parametes
