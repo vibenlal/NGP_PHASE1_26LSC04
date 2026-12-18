@@ -292,3 +292,36 @@ public class Main {
     }
 }
 
+abstract class:
+
+abstract class vehicle
+
+{
+    abstract void start();
+    }
+class car extends vehicle
+{
+    void start()
+    {
+        System.out.println("car");
+    }
+}
+class bike extends vehicle
+{
+    void start()
+    {
+        System.out.println("bike");
+    }
+}
+
+class Main 
+{
+    public static void main (String[] args) {
+        car obj1=new car();
+        obj1.start();
+        bike obj2=new bike();
+        obj2.start();
+        
+    }
+}
+
