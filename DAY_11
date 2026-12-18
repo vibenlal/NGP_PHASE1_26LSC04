@@ -357,4 +357,21 @@ Enter the height:
 Circle Area: 78.5
 Rectangle Area: 40.0
 Triangle Area: 20.0
+PACKAGES IN JAVA:
+  A PACKAGE GROUPS RELATED CLASS AND INTERFACE AND AVOIDS NAMING CONFLITS
+A COLLEGE APP ORGANISE 
+STUDENT
+FACULTY
+EXAMINATION       
+EXAMINATION
+FEES
+LIBRARY
+
+PACKAGE       PURPOSE                EXAMPLE CLASS
+JAVA.LANG     CORE JAVA               STRINGMATH,system
+java.util     Collection,utilities    Arraylist,Hashmap,Scanner
+java.io        input and output       File,BufferedReader
+java.time       date and time          localdate,LocalTime
+java.net         networking             url,socket
+
 
