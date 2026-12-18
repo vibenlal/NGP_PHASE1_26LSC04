@@ -41,4 +41,167 @@ import java.util.*;
      m.add(a,b,c);
 	}
 }
- diffent 
+2. diffent types of parameyer:
+    import java.util.*;
+
+class Main {
+
+    void add(int a, float b) {
+        System.out.println(a + " " + b);
+    }
+
+    void add(double c, char d) {
+        System.out.println(c + " " + d);
+    }
+
+    public static void main(String[] args) {
+
+        Scanner obj = new Scanner(System.in);
+
+        int a = obj.nextInt();
+        float b = obj.nextFloat();
+
+        double c = obj.nextDouble();
+        char d = obj.next().charAt(0);
+
+        Main m = new Main();
+
+        m.add(a, b);
+        m.add(c, d);
+
+        obj.close();
+    }
+}
+3.  different order of parameter
+  import java.util.*;
+
+class Main {
+    void add(int a, char b) {
+        System.out.println(a + " " + b);
+    }
+
+    void add(char c, int b) {
+        System.out.println(c + " " + b);
+    }
+
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+
+        int a = obj.nextInt();
+        char b = obj.next().charAt(0);
+
+        char c = obj.next().charAt(0);
+        int d = obj.nextInt();
+
+        Main m = new Main();
+
+        m.add(a, b);
+        m.add(c, d);
+
+        obj.close();
+    }
+}
+
+You are asked to develop a Java application using the concept of Method Overloading.
+
+Create a class named Student with the following details:
+
+Student Information:
+- Student Name
+- Register Number
+- Subject Marks
+Requirements
+1. Create a class named Student.
+2. Declare the following instance variables:
+   - String studentName
+   - int registerNumber
+3. Create a constructor to initialize the student name and register number using user input.
+4. Create three overloaded methods with the same method name calculateTotal().
+Method	Description
+calculateTotal(int m1, int m2)	Calculate total of 2 subjects
+calculateTotal(int m1, int m2, int m3)	Calculate total of 3 subjects
+calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
+5. Get the number of subjects from the user.
+6. Based on the number of subjects, call the appropriate overloaded method.
+7. Display the student details and total marks.
+
+import java.util.*;
+
+class Student {
+
+    String studentName;
+    int registerNumber;
+
+    
+    Student(String studentName, int registerNumber) {
+        this.studentName = studentName;
+        this.registerNumber = registerNumber;
+    }
+
+    
+    int calculateTotal(int m1, int m2) {
+        return m1 + m2;
+    }
+
+   
+    int calculateTotal(int m1, int m2, int m3) {
+        return m1 + m2 + m3;
+    }
+
+   
+    int calculateTotal(int m1, int m2, int m3, int m4) {
+        return m1 + m2 + m3 + m4;
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter student name: ");
+        String name = sc.nextLine();
+
+        System.out.print("Enter register number: ");
+        int reg = sc.nextInt();
+
+        Student s = new Student(name, reg);
+
+        System.out.print("Enter number of subjects: ");
+        int n = sc.nextInt();
+
+        int total = 0;
+
+        if (n == 2) {
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+
+            total = s.calculateTotal(m1, m2);
+        }
+        else if (n == 3) {
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+
+            total = s.calculateTotal(m1, m2, m3);
+        }
+        else if (n == 4) {
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            int m4 = sc.nextInt();
+
+            total = s.calculateTotal(m1, m2, m3, m4);
+        }
+        else {
+            System.out.println("Invalid number of subjects");
+            sc.close();
+            return;
+        }
+
+        System.out.println("\nStudent Details");
+        System.out.println("Name: " + s.studentName);
+        System.out.println("Register Number: " + s.registerNumber);
+        System.out.println("Total Marks: " + total);
+
+        sc.close();
+    }
+}
