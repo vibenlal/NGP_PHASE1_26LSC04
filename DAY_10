@@ -325,3 +325,28 @@ class Main
     }
 }
 
+
+
+INTERFACE:
+
+interface cam{
+    void photo();
+}
+interface music{
+    void song();
+}
+class vivo implements cam,music{
+    public void photo(){
+        System.out.println("Clarity is Good");
+    }
+    public void song(){
+        System.out.println("Sound is Clear");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        vivo ob = new vivo();
+        ob.photo();
+        ob.song();
+    }
+}
