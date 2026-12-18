@@ -205,3 +205,156 @@ class Student {
         sc.close();
     }
 }
+****************************----------------------------------------********************************--------------------------------------------**************************
+method overriding
+concepts
+class Payment
+{
+    void pay()
+    {
+        System.out.println("payment should be processed by bank");
+    }
+}
+class Gpay extends Payment
+{
+    void pay()
+    {
+        System.out.println("Pin is required");
+    }
+}
+class Creditcard extends Payment
+{
+    void pay()
+    {
+        System.out.println("Cvv number  is required");
+    }
+}
+
+      class Main
+      {
+          public static void main (String[] args) {
+              Payment g=new Gpay();
+              g.pay();
+              Creditcard c=new Creditcard();
+              c.pay();
+          }
+      } 
+example:
+    A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+import java.util.*;
+
+class Shape {
+    void calculateArea() {
+        System.out.println("Calculating Area");
+    }
+}
+
+class Circle extends Shape {
+    double r;
+
+    Circle(double r) {
+        this.r = r;
+    }
+
+    @Override
+    void calculateArea() {
+        double area = 3.14 * r * r;
+        System.out.println("Circle Area: " + area);
+    }
+}
+
+class Rectangle extends Shape {
+    double l, b;
+
+    Rectangle(double l, double b) {
+        this.l = l;
+        this.b = b;
+    }
+
+    @Override
+    void calculateArea() {
+        double area = l * b;
+        System.out.println("Rectangle Area: " + area);
+    }
+}
+
+class Triangle extends Shape {
+    double base, h;
+
+    Triangle(double base, double h) {
+        this.base = base;
+        this.h = h;
+    }
+
+    @Override
+    void calculateArea() {
+        double area = 0.5 * base * h;
+        System.out.println("Triangle Area: " + area);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner obj = new Scanner(System.in);
+
+        System.out.println("Enter the radius:");
+        double r = obj.nextDouble();
+
+        System.out.println("Enter the Length:");
+        double l = obj.nextDouble();
+
+        System.out.println("Enter the Breadth:");
+        double b = obj.nextDouble();
+
+        System.out.println("Enter the base:");
+        double base = obj.nextDouble();
+
+        System.out.println("Enter the height:");
+        double h = obj.nextDouble();
+
+        Shape c = new Circle(r);
+        Shape rec = new Rectangle(l, b);
+        Shape t = new Triangle(base, h);
+
+        c.calculateArea();
+        rec.calculateArea();
+        t.calculateArea();
+
+        obj.close();
+    }
+}
+output:
+  Enter the radius:
+5
+Enter the Length:
+10
+Enter the Breadth:
+4
+Enter the base:
+8
+Enter the height:
+5
+Circle Area: 78.5
+Rectangle Area: 40.0
+Triangle Area: 20.0
+
