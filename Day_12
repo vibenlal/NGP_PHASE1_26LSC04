@@ -45,7 +45,146 @@ public class Main
         System.out.print(obj.get(3));
 	}
 }
-4. 
+4. import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj = new ArrayList<>();
+        Scanner sc = new Scanner(System.in);
+        int i, n;
+        n = sc.nextInt();
+        
+        for (i = 0; i < n; i++) {
+            obj.add(sc.nextInt());
+        }
+        
+        System.out.println(obj);
+        obj.add(1, 50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1, 100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+        
+        // Fixed: Capital 'O' in valueOf
+        obj.remove(Integer.valueOf(100)); 
+        System.out.println(obj);
+        
+        System.out.println(obj.size());
+        System.out.println(obj.contains(10));
+        
+        obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+        
+        // Fixed: Capital 'O' in indexOf
+        System.out.println(obj.indexOf(10)); 
+    }
+}
+
+********************************************************************************************************************************************************************************
+LINKED LIST:
+   1. add element
+	    import java.util.*;
+class main {
+    public static void main (String[] args) {
+        LinkedList<Integer> obj = new LinkedList<>();
+       	obj.add(10);
+		obj.add(20);
+		System.out.print(obj);
+    }
+}
+2.add first element
+import java.util.*;
+class main {
+    public static void main (String[] args) {
+        LinkedList<Integer> obj = new LinkedList<>();
+       	obj.add(10);
+		obj.add(20);
+		 obj.addFirst(5);
+		System.out.print(obj);
+    }
+}
+3. add at last
+import java.util.*;
+class main {
+    public static void main (String[] args) {
+        LinkedList<Integer> obj = new LinkedList<>();
+       	obj.add(10);
+		obj.add(20);
+		 obj.addFirst(5);
+		  obj.addLast(30);
+		System.out.print(obj);
+    }
+}
+Access a specific index element.
+import java.util.*;
+class main {
+    public static void main (String[] args) {
+        LinkedList<Integer> obj = new LinkedList<>();
+       	obj.add(10);
+		obj.add(20);
+	    obj.addFirst(5);
+	    obj.addLast(30);
+	     int element = obj.get(1); 
+		 System.out.println("Element at index1:" + element);
+    }
+}
+first element
+import java.util.*;
+class main {
+    public static void main (String[] args) {
+        LinkedList<Integer> obj = new LinkedList<>();
+       	obj.add(10);
+		obj.add(20);
+	    obj.addFirst(5);
+	    obj.addLast(30);
+	     obj.getFirst();
+	     int element = obj.get(1); 
+		 System.out.println("Element at first:" + element);
+    }
+}
+
+Array list:
+2.Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+6. Calculate the discount based on the following conditions:
+Total purchase amount	Discount
+Below ₹1,000	        No discount
+₹1,000 – ₹2,999	          10%
+₹3,000 – ₹4,999	          15%
+₹5,000 and above	  20%
+Sample Input
+Enter 5 product prices:
+
+500
+1200
+800
+1500
+1000
+
+
+Expected Output
+Product Prices:
+
+500
+1200
+800
+1500
+1000
+
+Total Amount: Rs. 5000
+
+Discount: 20%
+
+Discount Amount: Rs. 1000
+
+Final Bill Amount: Rs. 4000
+
+
 
 
 		
