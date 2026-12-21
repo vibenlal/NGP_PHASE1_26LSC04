@@ -29,7 +29,7 @@ public class Main
 }
 		
 
-import java.util.*;
+3 import java.util.*;
 public class Main
 {
 	public static void main(String[] args) {
@@ -45,74 +45,12 @@ public class Main
         System.out.print(obj.get(3));
 	}
 }
+4. 
+
+
 		
-import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-		ArrayList obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        int i,n;
-        n=sc.nextInt();
-        for(i=0;i<n;i++)
-        obj.add(sc.nextInt());
-        System.out.println(obj);
-        obj.add (1,50);
-        System.out.print(obj);
-        System.out.print(obj.get(3));
-	}
-}
-		
-import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-		ArrayList obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        int i,n;
-        n=sc.nextInt();
-        for(i=0;i<n;i++)
-        obj.add(sc.nextInt());
-        System.out.println(obj);
-        obj.add (1,50);
-        System.out.print(obj);
-        System.out.print(obj.get(3));
-	}
-}
-		
-import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-		ArrayList obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        int i,n;
-        n=sc.nextInt();
-        for(i=0;i<n;i++)
-        obj.add(sc.nextInt());
-        System.out.println(obj);
-        obj.add (1,50);
-        System.out.print(obj);
-        System.out.print(obj.get(3));
-	}
-}
-		
-import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-		ArrayList obj=new ArrayList();
-        Scanner sc=new Scanner(System.in);
-        int i,n;
-        n=sc.nextInt();
-        for(i=0;i<n;i++)
-        obj.add(sc.nextInt());
-        System.out.println(obj);
-        obj.add (1,50);
-        System.out.print(obj);
-        System.out.print(obj.get(3));
-	}
-}
+	
+
 		
 
 
