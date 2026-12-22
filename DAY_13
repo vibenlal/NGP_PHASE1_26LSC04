@@ -1,1 +1,285 @@
+SET:
+HASHSET
+1. add()
+Adds an element to the HashSet. Duplicate elements are not allowed.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
 
+2. remove()
+Removes the specified element from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.remove(10);
+
+3. contains()
+Checks whether the specified element is present in the HashSet. Returns true or false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.contains(20);
+
+4. size()
+Returns the total number of elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+hs.size();
+
+5. isEmpty()
+Checks whether the HashSet is empty. Returns true if empty, otherwise false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.isEmpty();
+
+6. clear()
+Removes all elements from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+hs.clear();
+
+7. addAll()
+Adds all elements from another collection into the HashSet. Duplicate elements are ignored.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.addAll(hs2);
+
+8. removeAll()
+Removes all elements that are common between two collections from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.removeAll(hs2);
+
+9. retainAll()
+Keeps only the common elements between two collections and removes the remaining elements.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.retainAll(hs2);
+
+10. iterator()
+Returns an iterator to traverse the elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+Iterator<Integer> it = hs.iterator();
+1.1. add()
+Adds an element to the HashSet. Duplicate elements are not allowed.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		TreeSet hs = new TreeSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        System.out.print(hs);
+
+	}
+}
+2.2. remove()
+Removes the specified element from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.remove(10);
+2. remove()
+Removes the specified element from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.remove(10);
+3.3. contains()
+Checks whether the specified element is present in the HashSet. Returns true or false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.contains(20);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.add(40);
+        hs.contains(20);
+        System.out.print(hs.contains(20));
+
+	}
+}
+4.4. size()
+// Returns the total number of elements present in the HashSet.
+// HashSet<Integer> hs = new HashSet<>();
+// hs.add(10);
+// hs.add(20);
+// hs.add(30);
+// hs.size();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.add(40);
+        hs.size();
+        System.out.print(hs.size());
+
+	}
+}
+5.// 5. isEmpty()
+// Checks whether the HashSet is empty. Returns true if empty, otherwise false.
+// HashSet<Integer> hs = new HashSet<>();
+// hs.add(10);
+// hs.isEmpty();
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		HashSet hs = new HashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.add(40);
+         
+        System.out.print( hs.isEmpty());
+
+	}
+}
+6.6. clear()
+// Removes all elements from the HashSet.
+// HashSet<Integer> hs = new HashSet<>();
+// hs.add(10);
+// hs.add(20);
+// hs.add(30);
+// hs.clear();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		HashSet hs = new HashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.add(40);
+        hs.clear();
+        System.out.print( hs);
+
+	}
+}
+7.// 7. addAll()
+// Adds all elements from another collection into the HashSet. Duplicate elements are ignored.
+// HashSet<Integer> hs = new HashSet<>();
+// hs.add(10);
+// hs.add(20);
+
+// HashSet<Integer> hs2 = new HashSet<>();
+// hs2.add(20);
+// hs2.add(30);
+
+// hs.addAll(hs2);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		HashSet hs = new HashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.add(40);
+        HashSet hs2 = new HashSet();
+        hs2.add(50);
+        hs2.add(60);
+        hs.addAll(hs2);
+        System.out.print( hs);
+
+	}
+}
+8. 8. removeAll()
+// Removes all elements that are common between two collections from the HashSet.
+// HashSet<Integer> hs = new HashSet<>();
+// hs.add(10);
+// hs.add(20);
+// hs.add(30);
+
+// HashSet<Integer> hs2 = new HashSet<>();
+// hs2.add(20);
+// hs2.add(30);
+
+// hs.removeAll(hs2);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		HashSet hs = new HashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.add(40);
+        HashSet hs2 = new HashSet();
+        hs2.add(50);
+        hs2.add(60);
+        hs.removeAll(hs2);
+        System.out.print( hs);
+
+	}
+}
+9.// 9. retainAll()
+// Keeps only the common elements between two collections and removes the remaining elements.
+// HashSet<Integer> hs = new HashSet<>();
+// hs.add(10);
+// hs.add(20);
+// hs.add(30);
+
+// HashSet<Integer> hs2 = new HashSet<>();
+// hs2.add(20);
+// hs2.add(30);
+
+10.10 // hs.retainAll(hs2);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		HashSet hs = new HashSet();
+ Iterator<Integer> it=hs.iterator();
+         System.out.print("printing the elementss using iterator: ");
+         while(it.hasNext()){
+             
+             System.out.print(it.next()+" , ");
+         }
+    }
+}
