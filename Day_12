@@ -264,7 +264,14 @@ true
 15. firstElement() 
 Returns the bottom (first) element
 
-1.
+1.1. push() 
+Adds an element to the top of the stack. 
+Stack<Integer> st = new Stack<>(); 
+st.push(10); 
+st.push(20); 
+st.push(30); 
+Output 
+[10, 20, 30] 
 import java.util.Stack;
 
 public class Main {
@@ -278,7 +285,443 @@ public class Main {
         System.out.println("Stack: " + st);
     }
 }
-pop
+2. pop() 
+Removes and returns the top element. 
+st.pop(); 
+Output 
+30 
+Stack becomes 
+[10, 20] 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+         st.pop();
+        System.out.println(st);
+    }
+}
+3. peek() 
+Returns the top element without removing it. 
+st.peek(); 
+Output 
+20 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+         
+        System.out.println(st.peek());
+    }
+}
+4. empty() 
+Checks whether the stack is empty. 
+st.empty(); 
+Output 
+false 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+         
+        System.out.println(st.empty());
+    }
+}
+5. search() 
+Returns the position of an element from the top (1-based). 
+st.search(10); 
+Output 
+2 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+        
+        System.out.println(st.search(10));
+    }
+}
+
+6. add() 
+Adds an element to the end (inherited from Vector). 
+st.add(40); 
+Output 
+[10, 20, 40]
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+        st.add(40); 
+        System.out.println(st);
+    }
+}
+7. get() 
+Returns the element at the specified index. 
+st.get(1); 
+Output 
+20 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+        
+        System.out.println(st.get(1));
+    }
+}
+
+8. set() 
+Updates an element. 
+st.set(1, 100); 
+Output 
+[10, 100, 40] 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+        st.set(1, 100);
+        System.out.println(st);
+    }
+}
+9. contains() 
+Checks whether an element exists. 
+st.contains(100); 
+Output 
+true 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+       st.contains(100);
+        System.out.println(st.contains(100));
+    }
+}
+
+10. remove(int index) 
+Removes an element using its index. 
+st.remove(1); 
+Output 
+[10, 40] 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+       st.remove(1);
+        System.out.println(st);
+    }
+}
+11. remove(Object o) 
+Removes the specified element. 
+st.remove(Integer.valueOf(40)); 
+Output 
+[10] 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+       st.remove(Integer.valueOf(30)); 
+        System.out.println(st);
+    }
+}
+12. clear() 
+Removes all elements. 
+st.clear(); 
+Output 
+[] 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+      st.clear(); 
+        System.out.println(st);
+    }
+}
+13. size() 
+Returns the number of elements. 
+st.size(); 
+Output 
+3 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+      
+        System.out.println(st.size());
+    }
+}
+14. isEmpty() 
+Checks whether the stack is empty. 
+st.isEmpty(); 
+Output 
+true 
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+      
+        System.out.println(st.isEmpty());
+    }
+}
+15. firstElement() 
+Returns the bottom (first) element
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+      
+        System.out.println( st.firstElement());
+    }
+}
+*******************************************************  ***************************************************************    ***********************************************************
+VECTOR LIST:
+VECTOR:
+1. add() – Adds an element to the end of the vector.
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Vector<Integer> v = new Vector<>();
+              v.add(10);
+              v.add(20);
+               v.add(30);
+      
+        System.out.println( v);
+    }
+}
+
+2. add(index, value) – Inserts an element at the specified index.
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Vector<Integer> v = new Vector<>();
+              v.add(10);
+              v.add(20);
+               v.add(30);
+            
+      
+        System.out.println(  v.get(1));
+    }
+}
+
+
+3. get() – Returns the element at the specified index.
+
+4. set() – Updates an element at the specified index.
+
+5. remove(int index) – Removes an element using its index.
+
+6. remove(Object o) – Removes the specified element.
+
+7. size() – Returns the number of elements.
+
+8. contains() – Checks whether an element exists.
+
+9. isEmpty() – Checks whether the vector is empty.
+
+10. clear() – Removes all elements.
+
+11. indexOf() – Returns the first index of the specified element.
+
+12. lastIndexOf() – Returns the last index of the specified element.
+
+13. firstElement() – Returns the first element.
+
+14. lastElement() – Returns the last element.
+
+15. elementAt() – Returns the element at the specified index.
+
+16. capacity() – Returns the current capacity of the vector.
+
+17. ensureCapacity() – Ensures the minimum capacity of the vector.
+
+18. trimToSize() – Reduces capacity to match the current size.
+
+19. addElement() – Adds an element to the end of the vector.
+
+20. removeElement() – Removes the specified element.
+
+21. removeAllElements() – Removes all elements from the vector.
+
+22. insertElementAt() – Inserts an element at the specified index.
+
+23. setElementAt() – Updates an element at the specified index.
+
+24. removeElementAt() – Removes an element at the specified index.
+
+25. copyInto() – Copies vector elements into an array.
+
+
+
+import java.util.Vector;
+
+class Main {
+    public static void main(String[] args) {
+
+        Vector<Integer> v = new Vector<>();
+
+        // 1. add()
+        v.add(10);
+        v.add(20);
+        v.add(30);
+        v.add(20);
+        System.out.println("Vector: " + v);
+
+        // 2. add(index, value)
+        v.add(2, 25);
+        System.out.println("After add: " + v);
+
+        // 3. get()
+        System.out.println("Get: " + v.get(1));
+
+        // 4. set()
+        v.set(1, 15);
+        System.out.println("After set: " + v);
+
+        // 5. remove(index)
+        v.remove(0);
+        System.out.println("After remove index: " + v);
+
+        // 6. remove(Object)
+        v.remove(Integer.valueOf(20));
+        System.out.println("After remove object: " + v);
+
+        // 7. size()
+        System.out.println("Size: " + v.size());
+
+        // 8. contains()
+        System.out.println("Contains 25: " + v.contains(25));
+
+        // 9. isEmpty()
+        System.out.println("Is Empty: " + v.isEmpty());
+
+        // 10. indexOf()
+        System.out.println("Index: " + v.indexOf(25));
+
+        // 11. lastIndexOf()
+        System.out.println("Last Index: " + v.lastIndexOf(20));
+
+        // 12. firstElement()
+        System.out.println("First: " + v.firstElement());
+
+        // 13. lastElement()
+        System.out.println("Last: " + v.lastElement());
+
+        // 14. elementAt()
+        System.out.println("Element at 1: " + v.elementAt(1));
+
+        // 15. capacity()
+        System.out.println("Capacity: " + v.capacity());
+
+        // 16. ensureCapacity()
+        v.ensureCapacity(20);
+
+        // 17. trimToSize()
+        v.trimToSize();
+
+        // 18. addElement()
+        v.addElement(40);
+        System.out.println("After addElement: " + v);
+
+        // 19. removeElement()
+        v.removeElement(Integer.valueOf(40));
+        System.out.println("After removeElement: " + v);
+
+        // 20. insertElementAt()
+        v.insertElementAt(50, 1);
+        System.out.println("After insertElementAt: " + v);
+
+        // 21. setElementAt()
+        v.setElementAt(60, 1);
+        System.out.println("After setElementAt: " + v);
+
+        // 22. removeElementAt()
+        v.removeElementAt(1);
+        System.out.println("After removeElementAt: " + v);
+
+        // 23. copyInto()
+        Object[] arr = new Object[v.size()];
+        v.copyInto(arr);
+        System.out.println("Copied Array: " +
+                           java.util.Arrays.toString(arr));
+
+        // 24. removeAllElements()
+        v.removeAllElements();
+        System.out.println("After removeAllElements: " + v);
+
+        // 25. clear()
+        v.clear();
+        System.out.println("After clear: " + v);
+    }
+}
 
 
 
