@@ -1185,10 +1185,279 @@ import java.util.*;
 
 	}
 }
-	
- 
- 
 
+**************************************************   **************************************************   *************************************************************     ********************************************
+	1. add()
+Inserts an element into the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+
+2. offer()
+Inserts an element into the queue. Returns true if the insertion is successful.
+Queue<Integer> q = new LinkedList<>();
+q.offer(10);
+q.offer(20);
+q.offer(30);
+
+3. remove()
+Removes and returns the first element from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.remove();
+
+4. poll()
+Removes and returns the first element. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.poll();
+
+5. element()
+Returns the first element without removing it. Throws an exception if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.element();
+
+6. peek()
+Returns the first element without removing it. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.peek();
+
+7. size()
+Returns the total number of elements present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.size();
+
+8. isEmpty()
+Checks whether the queue is empty. Returns true if empty, otherwise false.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.isEmpty();
+
+9. contains()
+Checks whether the specified element is present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.contains(20);
+
+10. clear()
+Removes all elements from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.clear();
+ 
+1. add()
+Inserts an element into the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+           q.add(10);
+           q.add(20);
+           q.add(30);
+        System.out.print( q);
+
+	}
+}
+
+2. offer()
+Inserts an element into the queue. Returns true if the insertion is successful.
+Queue<Integer> q = new LinkedList<>();
+q.offer(10);
+q.offer(20);
+q.offer(30);
+
+ import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+          
+
+        System.out.print( q.offer(10));
+        System.out.print( q.offer(20));
+        System.out.print( q.offer(30));
+
+	}
+}
+
+3. remove()
+Removes and returns the first element from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.remove();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+           q.add(10);
+           q.add(20);
+           q.add(30);
+           
+        System.out.print( q.remove());
+
+	}
+}
+
+4. poll()
+Removes and returns the first element. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.poll();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+           q.add(10);
+           q.add(20);
+           q.add(30);
+           
+        System.out.print( q.poll());
+
+	}
+}
+	
+5. element()
+Returns the first element without removing it. Throws an exception if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.element();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+           q.add(10);
+           q.add(20);
+           q.add(30);
+           
+        System.out.print( q.element());
+
+	}
+}
+	6. peek()
+Returns the first element without removing it. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.peek();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+           q.add(10);
+           q.add(20);
+           q.add(30);
+           
+        System.out.print( q.peek());
+
+	}
+}
+	
+7. size()
+Returns the total number of elements present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.size();
+ import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+           q.add(10);
+           q.add(20);
+           q.add(30);
+           
+        System.out.print( q.size());
+
+	}
+}
+	
+ 8. isEmpty()
+Checks whether the queue is empty. Returns true if empty, otherwise false.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.isEmpty();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+           q.add(10);
+           q.add(20);
+           q.add(30);
+           
+        System.out.print( q.isEmpty());
+
+	}
+}
+	
+ 9. contains()
+Checks whether the specified element is present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.contains(20);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+           q.add(10);
+           q.add(20);
+           q.add(30);
+           
+        System.out.print( q.contains(20));
+
+	}
+}
+	10. clear()
+Removes all elements from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.clear();
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+    Queue<Integer> q = new LinkedList<>();
+           q.add(10);
+           q.add(20);
+           q.add(30);
+           q.clear();
+        System.out.print( q);
+
+	}
+}
 
 
 
