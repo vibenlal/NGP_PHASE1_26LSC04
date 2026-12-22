@@ -283,3 +283,931 @@ import java.util.*;
          }
     }
 }
+************************************************************    ********************************************************   ****************************************************
+LINKED HASHSET:
+1. add()
+Adds an element to the HashSet. Duplicate elements are not allowed.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+2. remove()
+Removes the specified element from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.remove(10);
+
+3. contains()
+Checks whether the specified element is present in the HashSet. Returns true or false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.contains(20);
+
+4. size()
+Returns the total number of elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+hs.size();
+
+5. isEmpty()
+Checks whether the HashSet is empty. Returns true if empty, otherwise false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.isEmpty();
+
+6. clear()
+Removes all elements from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+hs.clear();
+
+7. addAll()
+Adds all elements from another collection into the HashSet. Duplicate elements are ignored.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.addAll(hs2);
+
+8. removeAll()
+Removes all elements that are common between two collections from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.removeAll(hs2);
+
+9. retainAll()
+Keeps only the common elements between two collections and removes the remaining elements.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.retainAll(hs2);
+
+10. iterator()
+Returns an iterator to traverse the elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+Iterator<Integer> it = hs.iterator();
+
+1. add()
+Adds an element to the HashSet. Duplicate elements are not allowed.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        System.out.print(hs);
+
+	}
+}
+2. remove()
+Removes the specified element from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.remove(10);
+   import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.remove(10);
+        System.out.print(hs);
+
+	}
+}
+3. contains()
+Checks whether the specified element is present in the HashSet. Returns true or false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.contains(20);
+
+     import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.contains(20);
+  
+        System.out.print(hs.contains(20));
+
+	}
+}
+4. size()
+Returns the total number of elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+hs.size();
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+       hs.size();
+  
+        System.out.print(hs.size());
+
+	}
+}
+5. isEmpty()
+Checks whether the HashSet is empty. Returns true if empty, otherwise false.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.isEmpty();
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+       hs.isEmpty();
+  
+        System.out.print(hs.isEmpty());
+
+	}
+}
+7. addAll()
+Adds all elements from another collection into the HashSet. Duplicate elements are ignored.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.addAll(hs2);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.add(40);
+        HashSet hs2 = new HashSet();
+        hs2.add(50);
+        hs2.add(60);
+        hs.addAll(hs2);
+        System.out.print( hs);
+
+	}
+}
+
+8. removeAll()
+Removes all elements that are common between two collections from the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.removeAll(hs2);
+   import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.add(40);
+        HashSet hs2 = new HashSet();
+        hs2.add(50);
+        hs2.add(60);
+        hs.removeAll(hs2);
+        System.out.print( hs);
+
+	}
+}
+
+9. retainAll()
+Keeps only the common elements between two collections and removes the remaining elements.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+HashSet<Integer> hs2 = new HashSet<>();
+hs2.add(20);
+hs2.add(30);
+
+hs.retainAll(hs2);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+		LinkedHashSet hs = new LinkedHashSet();
+		hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        hs.add(40);
+        HashSet hs2 = new HashSet();
+        hs2.add(50);
+        hs2.add(40);
+        hs.retainAll(hs2);
+        System.out.print( hs);
+
+	}
+}
+
+10. iterator()
+Returns an iterator to traverse the elements present in the HashSet.
+HashSet<Integer> hs = new HashSet<>();
+hs.add(10);
+hs.add(20);
+hs.add(30);
+
+Iterator<Integer> it = hs.iterator();
+
+**********************************************   ************************************************           *******************************************************************************************
+TREESET:
+ 
+//  1. add()
+// Adds an element to the TreeSet. Duplicate elements are not allowed. Elements are stored in ascending order by default.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(30);
+// ts.add(10);
+// ts.add(20);
+
+// 2. remove()
+// Removes the specified element from the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.remove(10);
+
+// 3. contains()
+// Checks whether the specified element is present in the TreeSet. Returns true or false.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.contains(20);
+
+// 4. size()
+// Returns the total number of elements present in the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.size();
+
+// 5. isEmpty()
+// Checks whether the TreeSet is empty. Returns true if empty; otherwise, false.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.isEmpty();
+
+// 6. clear()
+// Removes all elements from the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.clear();
+
+// 7. addAll()
+// Adds all elements from another collection into the TreeSet. Duplicate elements are ignored.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+
+// TreeSet<Integer> ts2 = new TreeSet<>();
+// ts2.add(20);
+// ts2.add(30);
+
+// ts.addAll(ts2);
+
+// 8. removeAll()
+// Removes all elements from the first TreeSet that are present in the second TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+
+// TreeSet<Integer> ts2 = new TreeSet<>();
+// ts2.add(20);
+// ts2.add(30);
+
+// ts.removeAll(ts2);
+
+// 9. retainAll()
+// Keeps only the common elements between two TreeSets and removes the remaining elements.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+
+// TreeSet<Integer> ts2 = new TreeSet<>();
+// ts2.add(20);
+// ts2.add(30);
+
+// ts.retainAll(ts2);
+
+// 10. iterator()
+// Returns an Iterator object to traverse the elements in the TreeSet one by one in ascending order.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(30);
+// ts.add(10);
+// ts.add(20);
+
+// Iterator<Integer> it = ts.iterator();
+// 11. first()
+// Returns the first (smallest) element in the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(30);
+// ts.add(10);
+// ts.add(20);
+// ts.first();
+// 12. last()
+// Returns the last (largest) element in the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(30);
+// ts.add(10);
+// ts.add(20);
+// ts.last();
+// 13. higher()
+// Returns the smallest element strictly greater than the specified element.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.higher(20);
+// 14. lower()
+// Returns the largest element strictly smaller than the specified element.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.lower(20);
+// 15. ceiling()
+// Returns the smallest element greater than or equal to the specified element.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.ceiling(15);
+// 16. floor()
+// Returns the largest element smaller than or equal to the specified element.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.floor(25);
+// 17. pollFirst()
+// Removes and returns the first (smallest) element. Returns null if the TreeSet is empty.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.pollFirst();
+// 18. pollLast()
+// Removes and returns the last (largest) element. Returns null if the TreeSet is empty.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.pollLast();
+// 19. descendingSet()
+// Returns a reverse-order view of the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.descendingSet();
+// 20. subSet()
+// Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.add(40);
+// ts.subSet(10, 30);
+//  1. add()
+// Adds an element to the TreeSet. Duplicate elements are not allowed. Elements are stored in ascending order by default.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(30);
+// ts.add(10);
+// ts.add(20);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	 ts.add(30);
+     ts.add(10);
+     ts.add(20);
+     System.out.print(ts);
+	}
+}
+
+2. remove()
+// Removes the specified element from the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.remove(10);
+            import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	 ts.add(30);
+     ts.add(10);
+     ts.add(20);
+     ts.remove(10);
+     System.out.print(ts);
+	}
+}
+
+// 3. contains()
+// Checks whether the specified element is present in the TreeSet. Returns true or false.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.contains(20);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	 ts.add(30);
+     ts.add(10);
+     ts.add(20);
+     ts.remove(10);
+     ts.contains(20);
+     System.out.print(ts.contains(20));
+	}
+}
+
+
+// 4. size()
+// Returns the total number of elements present in the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.size();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	 ts.add(30);
+     ts.add(10);
+     ts.add(20);
+     
+     ts.size();
+     System.out.print(ts.size());
+	}
+}
+
+	// 5. isEmpty()
+// Checks whether the TreeSet is empty. Returns true if empty; otherwise, false.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.isEmpty();
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	 ts.add(30);
+     ts.add(10);
+     ts.add(20);
+     
+     ts.isEmpty();
+     System.out.print(ts.isEmpty());
+	}
+}
+	
+
+// 6. clear()
+// Removes all elements from the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.clear();
+
+
+ import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	 ts.add(30);
+     ts.add(10);
+     ts.add(20);
+     
+     ts.clear();
+     System.out.print(ts);
+	}
+}
+	// 7. addAll()
+// Adds all elements from another collection into the TreeSet. Duplicate elements are ignored.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+
+// TreeSet<Integer> ts2 = new TreeSet<>();
+// ts2.add(20);
+// ts2.add(30);
+
+// ts.addAll(ts2);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(40);
+    TreeSet ts2 = new TreeSet();
+        ts2.add(50);
+        ts2.add(60);
+        ts2.addAll(ts2);
+        System.out.print( ts2);
+
+	}
+}
+	// 8. removeAll()
+// Removes all elements from the first TreeSet that are present in the second TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+
+// TreeSet<Integer> ts2 = new TreeSet<>();
+// ts2.add(20);
+// ts2.add(30);
+
+// ts.removeAll(ts2);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(40);
+    TreeSet ts2 = new TreeSet();
+        ts2.add(50);
+        ts2.add(60);
+        ts2.removeAll(ts2);
+        System.out.print( ts2);
+
+	}
+}
+// 9. retainAll()
+// Keeps only the common elements between two TreeSets and removes the remaining elements.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+
+// TreeSet<Integer> ts2 = new TreeSet<>();
+// ts2.add(20);
+// ts2.add(30);
+
+// ts.retainAll(ts2);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(40);
+    TreeSet ts2 = new TreeSet();
+        ts2.add(50);
+        ts2.add(60);
+       ts.retainAll(ts2);
+        System.out.print( ts2);
+
+	}
+}
+
+10. iterator()
+Returns an Iterator object to traverse the elements in the TreeSet one by one in ascending order.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+
+Iterator<Integer> it = ts.iterator();
+
+11. first()
+Returns the first (smallest) element in the TreeSet.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(30);
+ts.add(10);
+ts.add(20);
+ts.first();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(40);
+    ts.first();
+        System.out.print( ts.first());
+
+	}
+}
+// 12. last()
+// Returns the last (largest) element in the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(30);
+// ts.add(10);
+// ts.add(20);
+// ts.last();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(40);
+    ts.last();
+        System.out.print( ts.last());
+
+	}
+}
+13. higher()
+Returns the smallest element strictly greater than the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.higher(20);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(40);
+    ts.higher(20);
+        System.out.print( ts.higher(20));
+
+	}
+}
+
+14. lower()
+Returns the largest element strictly smaller than the specified element.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.lower(20);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(40);
+    ts.lower(20);
+        System.out.print( ts.lower(40));
+
+	}
+}
+
+
+// 15. ceiling()
+// Returns the smallest element greater than or equal to the specified element.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.ceiling(15);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(15);
+    
+        System.out.print( ts.ceiling(15));
+
+	}
+}
+/ 16. floor()
+// Returns the largest element smaller than or equal to the specified element.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.floor(25);
+
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(15);
+    
+        System.out.print( ts.floor(25));
+
+	}
+}
+17. pollFirst()
+Removes and returns the first (smallest) element. Returns null if the TreeSet is empty.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.pollFirst();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(15);
+    
+    
+        System.out.print( ts.pollFirst());
+
+	}
+}
+18. pollLast()
+Removes and returns the last (largest) element. Returns null if the TreeSet is empty.
+TreeSet<Integer> ts = new TreeSet<>();
+ts.add(10);
+ts.add(20);
+ts.add(30);
+ts.pollLast();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(15);
+    
+    
+        System.out.print( ts.pollLast());
+
+	}
+}
+
+ 19. descendingSet()
+// Returns a reverse-order view of the TreeSet.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.descendingSet();
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(15);
+    
+    
+        System.out.print( ts.descendingSet());
+
+	}
+}
+
+	// 20. subSet()
+// Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default.
+// TreeSet<Integer> ts = new TreeSet<>();
+// ts.add(10);
+// ts.add(20);
+// ts.add(30);
+// ts.add(40);
+// ts.subSet(10, 30);
+import java.util.*;
+ class Main
+{
+	public static void main(String[] args) {
+	TreeSet ts = new TreeSet();
+	ts.add(10);
+    ts.add(20);
+    ts.add(30);
+    ts.add(15);
+    
+    
+        System.out.print( ts.subSet(10, 30));
+
+	}
+}
+	
+ 
+ 
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
