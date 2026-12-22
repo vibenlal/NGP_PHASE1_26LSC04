@@ -1459,6 +1459,215 @@ import java.util.*;
 	}
 }
 
+**************************************************   ****************************************************************************8   **********************************************
+1. PriorityQueue Methods in Java
+1. add() – Adds an element to the priority queue.
+2. offer() – Inserts an element into the priority queue.
+3. peek() – Returns the highest-priority element without removing it.
+4. poll() – Returns and removes the highest-priority element.
+5. remove() – Removes an element from the priority queue.
+6. element() – Returns the highest-priority element.
+7. contains() – Checks whether an element exists.
+8. size() – Returns the number of elements.
+9. isEmpty() – Checks whether the queue is empty.
+10. clear() – Removes all elements.
+11. comparator() – Returns the comparator used to order elements.
+12. toArray() – Converts the queue into an array.
+
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+        // 1. add()
+        pq.add(30);
+        pq.add(10);
+        pq.add(20);
+        pq.add(40);
+        System.out.println("PriorityQueue: " + pq);
+
+        // 2. offer()
+        pq.offer(5);
+        System.out.println("After offer: " + pq);
+
+        // 3. peek()
+        System.out.println("Peek: " + pq.peek());
+
+        // 4. poll()
+        System.out.println("Poll: " + pq.poll());
+        System.out.println("After poll: " + pq);
+
+        // 5. remove()
+        pq.remove(20);
+        System.out.println("After remove: " + pq);
+
+        // 6. element()
+        System.out.println("Element: " + pq.element());
+
+        // 7. contains()
+        System.out.println("Contains 30: " + pq.contains(30));
+
+        // 8. size()
+        System.out.println("Size: " + pq.size());
+
+        // 9. isEmpty()
+        System.out.println("Is Empty: " + pq.isEmpty());
+
+        // 10. comparator()
+        System.out.println("Comparator: " + pq.comparator());
+
+        // 11. toArray()
+        Object[] arr = pq.toArray();
+        System.out.println("Array: " + Arrays.toString(arr));
+
+        // 12. clear()
+        pq.clear();
+        System.out.println("After clear: " + pq);
+    }
+}
+output:
+PriorityQueue: [10, 30, 20, 40]
+After offer: [5, 10, 20, 40, 30]
+Peek: 5
+Poll: 5
+After poll: [10, 30, 20, 40]
+After remove: [10, 30, 40]
+Element: 10
+Contains 30: true
+Size: 3
+Is Empty: false
+Comparator: null
+Array: [10, 30, 40]
+After clear: []
+2. Deque (Double Ended Queue) Methods in Java
+1. addFirst() – Adds an element at the beginning.
+2. addLast() – Adds an element at the end.
+3. offerFirst() – Inserts an element at the beginning.
+4. offerLast() – Inserts an element at the end.
+5. removeFirst() – Removes the first element.
+6. removeLast() – Removes the last element.
+7. pollFirst() – Retrieves and removes the first element.
+8. pollLast() – Retrieves and removes the last element.
+9. getFirst() – Returns the first element.
+10. getLast() – Returns the last element.
+11. peekFirst() – Returns the first element without removing it.
+12. peekLast() – Returns the last element without removing it.
+13. push() – Adds an element at the beginning.
+14. pop() – Removes the first element.
+15. removeFirstOccurrence() – Removes the first occurrence of an element.
+16. removeLastOccurrence() – Removes the last occurrence of an element.
+17. contains() – Checks whether an element exists.
+18. size() – Returns the number of elements.
+19. isEmpty() – Checks whether the deque is empty.
+20. clear() – Removes all elements.
+
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        Deque<Integer> dq = new ArrayDeque<>();
+
+        // 1. addFirst()
+        dq.addFirst(20);
+        dq.addFirst(10);
+        System.out.println("After addFirst: " + dq);
+
+        // 2. addLast()
+        dq.addLast(30);
+        dq.addLast(40);
+        System.out.println("After addLast: " + dq);
+
+        // 3. offerFirst()
+        dq.offerFirst(5);
+        System.out.println("After offerFirst: " + dq);
+
+        // 4. offerLast()
+        dq.offerLast(50);
+        System.out.println("After offerLast: " + dq);
+
+        // 5. removeFirst()
+        System.out.println("Remove First: " + dq.removeFirst());
+
+        // 6. removeLast()
+        System.out.println("Remove Last: " + dq.removeLast());
+
+        // 7. pollFirst()
+        System.out.println("Poll First: " + dq.pollFirst());
+
+        // 8. pollLast()
+        System.out.println("Poll Last: " + dq.pollLast());
+
+        // 9. getFirst()
+        System.out.println("Get First: " + dq.getFirst());
+
+        // 10. getLast()
+        System.out.println("Get Last: " + dq.getLast());
+
+        // 11. peekFirst()
+        System.out.println("Peek First: " + dq.peekFirst());
+
+        // 12. peekLast()
+        System.out.println("Peek Last: " + dq.peekLast());
+
+        // 13. push()
+        dq.push(100);
+        System.out.println("After push: " + dq);
+
+        // 14. pop()
+        System.out.println("Pop: " + dq.pop());
+
+        // Add duplicate values for occurrence methods
+        dq.addLast(20);
+        dq.addLast(30);
+
+        // 15. removeFirstOccurrence()
+        dq.removeFirstOccurrence(20);
+        System.out.println("After removeFirstOccurrence: " + dq);
+
+        // 16. removeLastOccurrence()
+        dq.removeLastOccurrence(30);
+        System.out.println("After removeLastOccurrence: " + dq);
+
+        // 17. contains()
+        System.out.println("Contains 20: " + dq.contains(20));
+
+        // 18. size()
+        System.out.println("Size: " + dq.size());
+
+        // 19. isEmpty()
+        System.out.println("Is Empty: " + dq.isEmpty());
+
+        // 20. clear()
+        dq.clear();
+        System.out.println("After clear: " + dq);
+    }
+}
+output:
+After addFirst: [10, 20]
+After addLast: [10, 20, 30, 40]
+After offerFirst: [5, 10, 20, 30, 40]
+After offerLast: [5, 10, 20, 30, 40, 50]
+Remove First: 5
+Remove Last: 50
+Poll First: 10
+Poll Last: 40
+Get First: 20
+Get Last: 30
+Peek First: 20
+Peek Last: 30
+After push: [100, 20, 30]
+Pop: 100
+After removeFirstOccurrence: [30, 20, 30]
+After removeLastOccurrence: [30, 20]
+Contains 20: true
+Size: 2
+Is Empty: false
+After clear: []
 
 
 
