@@ -1,6 +1,6 @@
 
 STRINGS
-
+ 
 
 get the string input from the user
 import java.util.*;
