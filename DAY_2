@@ -1,0 +1,170 @@
+WEBPAGES USED : https://assesspro.igenuinelearning.com
+                https://dreamieultra.dreamdart.io
+
+
+
+
+1. BY ESCAPE SEQUENCE
+class Main{
+    public static void main(String[] args){
+        System.out.println("NGP \"CS\" Batch");
+        System.out.println("Sanjay");
+    }
+}
+
+2. GET INTEGER INPUT FROM USER AND DISPLAY IT
+import java.util.Scanner; // or import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        System.out.println(a%10);
+    }
+}
+
+3.GET FLOAT INPUT FROM USER AND PRINT IT
+import java.util.Scanner; // or import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float b = sc.nextFloat(); // 1234.1234
+        float c = 123.54f;
+        System.out.println(b%10); // 4.123413
+        System.out.println(c); // 123.54
+        System.out.printf("%.2f",b); //1234.12
+    }
+}
+
+4.GET CHARCTER INPUT FROM USER AND DISPLAY IT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        char c = sc.next().charAt(5); // abcdefgh : character at index 5
+        System.out.println(c); // f
+    }
+}
+
+5.USING IF-ELSE TO CHECK THE INTEGER IS 0 OR NOT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt(); // a=0
+        if (a==0)
+        System.out.println("Equal");
+        else
+        System.out.println("Not Equal");
+    
+    }
+}
+
+6.GREATEST OF TWO NUMBERS
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int a = sc.nextInt(); //a=84
+         int b = sc.nextInt(); //b=56
+         if (a>b)
+         System.out.printf("%d is greater than %d",a,b);
+         else
+         System.out.printf("%d is less than %d",a,b);
+         sc.close();
+     }
+ }
+
+7.CHECK THE ENTERED NUMBER IS POSITIVE OR NEGATIVE OR ZERO
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int a = sc.nextInt(); 
+         if (a>0)
+         System.out.print("Positive");
+         else if (a<0)
+         System.out.print("Negative");
+         else
+         System.out.print("zero");
+         sc.close();
+     }
+ }
+
+8.CHECK THE ENTERED NUMBER IS DIVISIBLE BY 3 OR NOT (IF NOT:DISPLAY THE REMAINDER)
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int a = sc.nextInt(); 
+         if ((a%3)==0)
+         System.out.print("DIVISIBLE BY 3");
+         else
+         System.out.printf("NOT DIVISIBLE BY 3 AND REMAINDER IS %d",a%3);
+         sc.close();
+     }
+ }
+
+9.CHECK THE NUMBER IS DIVISIBLE BY 3 OR 5 OR BOTH
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int a = sc.nextInt(); 
+         if (((a%3)==0)&& ((a%5)==0)){
+             System.out.println("HiHello");
+            
+         }
+         else if ((a%3)==0){
+             System.out.println("Hi"); 
+         }
+        else if((a%5)==0){
+            System.out.println("Hello");
+        }
+        else{
+            System.out.println("Not Divisible by 3 and 5");
+        }
+         sc.close();
+     }
+ }
+
+10. CHECK WHETHER THE YEAR IS LEAP YEAR OR NOT
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int year = sc.nextInt(); 
+         if (((year%400)==0) || ((year%4)==0) && ((year%100)!=0))
+                System.out.println(year+" is a Leap Year.");
+        else
+            System.out.println(year+" is not a Leap Year.");
+         
+         sc.close();
+     }
+ }
+
+11. ELECTRICITY CALCULATOR
+  import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int eb = sc.nextInt();
+         int r1=10,r2=15,r3=20,r4=25,bill;
+         if (eb<=100 && eb>0){
+            bill=eb*r1;
+         }
+         else if (eb<=200 && eb>100){
+            int ext=eb-100;
+            bill=(100*r1)+(ext*r2);
+            }
+        else if (eb<=300 && eb>200){
+            int ext=eb-200;
+            bill=(100*r1)+(100*r2)+(ext*r3);
+        }
+        else{
+            int ext=eb-300;
+            bill=(100*r1)+(100*r2)+(100*r3)+(ext*r4);
+        }
+        System.out.println("Final Bill Amount: "+bill);
+         sc.close();
+     }
+ }
