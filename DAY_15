@@ -75,4 +75,91 @@ Final Output (printed in main)					100
 2	sum(a, 1) computes 10 + 0 = 10				
 3	sum(a, 2) computes 20 + 10 = 30				
 4	sum(a, 3) computes 30 + 30 = 60				
-5	sum(a, 4) computes 40 + 60 = 100				
+5	sum(a, 4) computes 40 + 60 = 100	
+import java.util.*;
+
+public class Main {
+    static void reverse(int arr[], int s, int e) { // Removed semicolon
+        if (s >= e) {
+            return;
+        }
+        int temp = arr[s];
+        arr[s] = arr[e]; // Changed arr[0] to arr[e]
+        arr[e] = temp;
+        reverse(arr, s + 1, e - 1);
+    }
+
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int n = obj.nextInt();
+        int arr[] = new int[n];
+        
+        for (int i = 0; i < n; i++) { // Removed semicolon
+            arr[i] = obj.nextInt();
+        }
+        
+        reverse(arr, 0, n - 1);
+        
+        for (int i : arr) {
+            System.out.print(i + " ");
+        }
+    }
+}
+
+prints continuse 0:
+mport java.util.*;
+
+public class Main {
+    static int mcz(int arr[], int n, int m, int fm) { 
+        if (n == arr.length) {
+            return fm;
+        }
+        if (arr[n] == 0) {
+            m++;
+            if (m > fm) {
+                fm = m;
+            }
+        } else { // 
+            m = 0;
+        }
+        return mcz(arr, n + 1, m, fm);
+    }
+
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int n = obj.nextInt();
+        int arr[] = new int[n];
+        
+        for (int i = 0; i < n; i++) { 
+            arr[i] = obj.nextInt();
+        }
+        
+        int result = mcz(arr, 0, 0, 0); 
+        System.out.println(result);      
+    }
+}
+reverse the string using recurtion
+
+import java.util.*;
+
+public class Main {
+    static void reverse(char []arr,int s,int e)
+    { 
+      if(s>=e)
+      return;
+      char temp= arr[s];
+      arr[s]=arr[e];
+      arr[e]=temp;
+      reverse(arr,s+1,e-1);
+    }
+       public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+       String n=obj.next();
+       char arr[]=n.toCharArray();
+       int e=arr.length-1;
+       reverse(arr,0,e);
+       System.out.print(new String (arr));
+        
+          
+    }
+}
