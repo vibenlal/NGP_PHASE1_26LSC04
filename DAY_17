@@ -1,1 +1,154 @@
+SINGLY LINKED LIST 
+INSERTY AT FRONT:
+import java.util.Scanner;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int data) {
+        this.data = data;
+        next = null;
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        Node head = null;
+
+        for (int i = 0; i < n; i++) {
+            int value = sc.nextInt();
+
+            Node newNode = new Node(value);
+            newNode.next = head;
+            head = newNode;
+        }
+
+        Node temp = head;
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+    }
+}
+END
+import java.util.Scanner;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int data) {
+        this.data = data;
+        next = null;
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        Node head = null;
+
+        for (int i = 0; i < n; i++) {
+            int value = sc.nextInt();
+
+            Node newNode = new Node(value);
+
+            if (head == null) {
+                head = newNode;
+            } else {
+                Node temp = head;
+
+                while (temp.next != null) {
+                    temp = temp.next;
+                }
+
+                temp.next = newNode;
+            }
+        }
+
+        Node temp = head;
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+    }
+}
+AT ANY POSITION
+import java.util.Scanner;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int data) {
+        this.data = data;
+        next = null;
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        Node head = null;
+
+        for (int i = 0; i < n; i++) {
+            int value = sc.nextInt();
+
+            Node newNode = new Node(value);
+
+            if (head == null) {
+                head = newNode;
+            } else {
+                Node temp = head;
+
+                while (temp.next != null) {
+                    temp = temp.next;
+                }
+
+                temp.next = newNode;
+            }
+        }
+
+        int value = sc.nextInt();
+        int pos = sc.nextInt();
+
+        Node newNode = new Node(value);
+
+        if (pos == 1) {
+            newNode.next = head;
+            head = newNode;
+        } else {
+            Node temp = head;
+
+            for (int i = 1; i < pos - 1 && temp != null; i++) {
+                temp = temp.next;
+            }
+
+            if (temp == null) {
+                System.out.println("Invalid Position");
+                return;
+            }
+
+            newNode.next = temp.next;
+            temp.next = newNode;
+        }
+
+        Node temp = head;
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+    }
+}
 
