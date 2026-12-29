@@ -1,4 +1,6 @@
 SINGLY LINKED LIST 
+
+
 INSERTY AT FRONT:
 import java.util.Scanner;
 
@@ -35,7 +37,11 @@ class Main {
         }
     }
 }
+
+
 END
+
+
 import java.util.Scanner;
 
 class Node {
@@ -81,7 +87,11 @@ class Main {
         }
     }
 }
+
+
+
 AT ANY POSITION
+
 import java.util.Scanner;
 
 class Node {
