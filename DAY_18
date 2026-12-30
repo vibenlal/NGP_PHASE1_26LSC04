@@ -90,5 +90,113 @@ public class Main
 		            System.out.println("Invalid choice");
 		    }
 		}
-	}
+	} 
+}
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int d) {
+        this.data = d;
+        this.next = null;
+    }
+}
+
+class Stack {
+    private Node top;
+
+    Stack() {
+        this.top = null;
+    }
+
+    void push(int d) {
+        Node n = new Node(d);
+        n.next = top;
+        top = n;
+
+        System.out.println("Inserted: " + top.data);
+    }
+
+    void pop() {
+        if (top == null) {
+            System.out.println("Stack Underflow");
+            return;
+        }
+
+        System.out.println("Deleted: " + top.data);
+        top = top.next;
+    }
+
+    void peek() {
+        if (top == null) {
+            System.out.println("Stack Underflow");
+            return;
+        }
+
+        System.out.println("Top element: " + top.data);
+    }
+
+    void display() {
+        if (top == null) {
+            System.out.println("Stack Underflow");
+            return;
+        }
+
+        Node temp = top;
+
+        while (temp != null) {
+            System.out.println(temp.data);
+            temp = temp.next;
+        }
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        Stack s = new Stack();
+
+        while (true) {
+            System.out.println("\n1.PUSH");
+            System.out.println("2.POP");
+            System.out.println("3.PEEK");
+            System.out.println("4.DISPLAY");
+            System.out.println("5.EXIT");
+
+            System.out.print("Enter choice: ");
+            int n = sc.nextInt();
+
+            switch (n) {
+
+                case 1:
+                    System.out.println("Enter the element to push:");
+                    int d = sc.nextInt();
+                    s.push(d);
+                    break;
+
+                case 2:
+                    s.pop();
+                    break;
+
+                case 3:
+                    s.peek();
+                    break;
+
+                case 4:
+                    s.display();
+                    break;
+
+                case 5:
+                    System.out.println("Exit");
+                    return;
+
+                default:
+                    System.out.println("Invalid choice");
+            }
+        }
+    }
 }
