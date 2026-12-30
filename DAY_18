@@ -1,1 +1,94 @@
+STACK:
+A STACK IS A  LIFO(Last In First Out)
+A Balances of braces
+(0) balanced braces
+0(00))) not balanced
 
+Implementation of stack
+using an array
+         linked list
+
+import java.util.*;
+class Stack{
+    int n;
+    int arr[];
+    int top;
+    Stack(int size){
+        this.n = size;
+        arr = new int[size];
+        this.top = -1;
+    }
+    void push(int d)
+    {
+        if(top==n-1){
+            System.out.println("stack overflow");
+            return;
+        }
+        arr[++top] = d;
+        System.out.println(arr[top]+" ");
+    }
+    void pop()
+    {
+        
+        if(top==-1){
+            System.out.println("stack underflow");
+            return;
+        }
+        System.out.println(arr[top]+" ");
+        top--;
+    }
+    void peek()
+    {
+        if(top==-1){
+            System.out.println("stack underflow");
+            return;
+        }
+        System.out.print(arr[top]+" ");
+    }
+    void display()
+    {
+       if(top==-1){
+            System.out.println("stack underflow");
+            return;
+        }
+        for(int i =top;i>=0;i--){
+            System.out.println(arr[top]+" ");
+        }
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int size = sc.nextInt();
+		Stack s = new Stack(size);
+		while(true){
+		    System.out.println("1.PUSH");
+		    System.out.println("2.POP");
+		    System.out.println("3.PEEK");
+		    System.out.println("4.DISPLAY");
+		    System.out.println("5.EXIT");
+		    int n = sc.nextInt();
+		    switch(n){
+		        case 1:
+		            System.out.println("Enter the Elemnt to push");
+		            int d = sc.nextInt();
+		            s.push(d);
+		            break;
+		        case 2:
+		            s.pop();
+		            break;
+		        case 3:
+		            s.peek();
+		            break;
+		        case 4:
+		            s.display();
+		            break;
+		        case 5:
+		            return;
+		       default:
+		            System.out.println("Invalid choice");
+		    }
+		}
+	}
+}
