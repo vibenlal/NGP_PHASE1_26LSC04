@@ -1,1 +1,175 @@
+queue using linked list
 
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int d) {
+        this.data = d;
+        this.next = null;
+    }
+}
+
+class Queue {
+    private Node front, rear;
+
+    Queue() {
+        this.front = null;
+        this.rear = null;
+    }
+
+  
+    void enqueue(int d) {
+        Node n = new Node(d);
+
+        if (rear == null) {
+            front = rear = n;
+        } else {
+            rear.next = n;
+            rear = n;
+        }
+
+        System.out.println("Inserted: " + d);
+    }
+
+    // DEQUEUE
+    void dequeue() {
+        if (front == null) {
+            System.out.println("Queue Underflow");
+            return;
+        }
+
+        System.out.println("Deleted: " + front.data);
+        front = front.next;
+
+        if (front == null) {
+            rear = null;
+        }
+    }
+
+    
+    void display() {
+        if (front == null) {
+            System.out.println("Queue Underflow");
+            return;
+        }
+
+        Node temp = front;
+
+        while (temp != null) {
+            System.out.println(temp.data);
+            temp = temp.next;
+        }
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        Queue q = new Queue();
+
+        while (true) {
+            System.out.println("\n1.ENQUEUE");
+            System.out.println("2.DEQUEUE");
+            System.out.println("3.PEEK");
+            System.out.println("4.DISPLAY");
+            System.out.println("5.EXIT");
+
+            System.out.print("Enter choice: ");
+            int n = sc.nextInt();
+
+            switch (n) {
+
+                case 1:
+                    System.out.println("Enter the element to enqueue:");
+                    int d = sc.nextInt();
+                    q.enqueue(d);
+                    break;
+
+                case 2:
+                    q.dequeue();
+                    break;
+
+               
+                case 4:
+                    q.display();
+                    break;
+
+                case 5:
+                    System.out.println("Exit");
+                    return;
+
+                default:
+                    System.out.println("Invalid choice");
+            }
+        }
+    }
+}
+op:
+1.ENQUEUE
+2.DEQUEUE
+3.PEEK
+4.DISPLAY
+5.EXIT
+Enter choice: 1
+Enter the element to enqueue:
+22
+Inserted: 22
+
+1.ENQUEUE
+2.DEQUEUE
+3.PEEK
+4.DISPLAY
+5.EXIT
+Enter choice: 1
+Enter the element to enqueue:
+33
+Inserted: 33
+
+1.ENQUEUE
+2.DEQUEUE
+3.PEEK
+4.DISPLAY
+5.EXIT
+Enter choice: 44
+Invalid choice
+
+1.ENQUEUE
+2.DEQUEUE
+3.PEEK
+4.DISPLAY
+5.EXIT
+Enter choice: 
+1
+Enter the element to enqueue:
+55
+Inserted: 55
+
+1.ENQUEUE
+2.DEQUEUE
+3.PEEK
+4.DISPLAY
+5.EXIT
+Enter choice: 2
+Deleted: 22
+
+1.ENQUEUE
+2.DEQUEUE
+3.PEEK
+4.DISPLAY
+5.EXIT
+Enter choice: 4
+33
+55
+
+1.ENQUEUE
+2.DEQUEUE
+3.PEEK
+4.DISPLAY
+5.EXIT
+Enter choice: 5
+Exit
