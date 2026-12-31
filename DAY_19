@@ -173,3 +173,261 @@ Enter choice: 4
 5.EXIT
 Enter choice: 5
 Exit
+
+*******************************************************************************---------------------------------------***************************************************************************************
+reverse a string using Stack
+import java.util.*;
+class Stack {
+    char arr[];
+    int top;
+    int n;
+    Stack(int size) {
+        n = size;
+        arr = new char[n];
+        top = -1;
+    }
+    void push(char ch) {
+        if (top == n - 1) {
+            System.out.println("Stack Overflow");
+            return;
+        }
+        arr[++top] = ch;
+    }
+    char pop() {
+        if (top == -1) {
+            System.out.println("Stack is Empty");
+            return '\0';
+        }
+        return arr[top--];
+    }
+}
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        Stack st = new Stack(s.length());
+        for (int i = 0; i < s.length(); i++) {
+            st.push(s.charAt(i));
+        }
+        while (st.top != -1) {
+            System.out.print(st.pop());
+        }
+    }
+}
+op:
+hi sanjay how are you
+uoy era woh yajnas ih
+***************************************************************************************************----------------------------------------------------------
+reverse a number using stack
+
+import java.util.*;
+
+class Stack {
+    int arr[];
+    int top = -1;
+
+    Stack(int n) {
+        arr = new int[n];
+    }
+
+    void push(int d) {
+        arr[++top] = d;
+    }
+
+    int pop() {
+        return arr[top--];
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int num = sc.nextInt();
+        String s = String.valueOf(num);
+
+        Stack st = new Stack(s.length());
+
+        for (int i = 0; i < s.length(); i++) {
+            st.push(s.charAt(i) - '0');
+        }
+
+        while (st.top != -1) {
+            System.out.print(st.pop());
+        }
+    }
+}
+
+implementing two stack using queue:
+
+import java.util.*;
+class queue {
+    Stack<Integer> s1 = new Stack<>();
+    Stack<Integer> s2 = new Stack<>();
+    void push(int d) {
+        s1.push(d);
+        System.out.println("Inserted: " + d);
+    }
+    int pop() {
+        if (s2.isEmpty()) {
+            while (!s1.isEmpty()) {
+                s2.push(s1.pop());
+            }
+        }
+        if (s2.isEmpty()) {
+            System.out.println("Queue is Empty");
+            return -1;
+        }
+        return s2.pop();
+    }
+    int peek() {
+        if (s2.isEmpty()) {
+            while (!s1.isEmpty()) {
+                s2.push(s1.pop());
+            }
+        }
+        if (s2.isEmpty()) {
+            System.out.println("Queue is Empty");
+            return -1;
+        }
+        return s2.peek();
+    }
+    boolean empty() {
+        return s1.isEmpty() && s2.isEmpty();
+    }
+    void display() {
+        if (empty()) {
+            System.out.println("Queue is Empty");
+            return;
+        }
+        Stack<Integer> temp = new Stack<>();
+        while (!s2.isEmpty()) {
+            temp.push(s2.pop());
+        }
+        while (!temp.isEmpty()) {
+            int d = temp.pop();
+            System.out.print(d + " ");
+            s2.push(d);
+        }
+        for (int d : s1) {
+            System.out.print(d + " ");
+        }
+        System.out.println();
+    }
+}
+class Main {
+    public static void main(String[] args) {
+        Scanner obj = new Scanner(System.in);
+        queue q = new queue();
+        while (true) {
+            System.out.println("\n1. Push");
+            System.out.println("2. Pop");
+            System.out.println("3. Peek");
+            System.out.println("4. Display");
+            System.out.println("5. Exit");
+            System.out.println("Enter the choice");
+            int ch = obj.nextInt();
+            switch (ch) {
+                case 1:
+                    System.out.println("Enter Element");
+                    int d = obj.nextInt();
+                    q.push(d);
+                    break;
+                case 2:
+                    System.out.println("Deleted: " + q.pop());
+                    break;
+                case 3:
+                    System.out.println("Front: " + q.peek());
+                    break;
+                case 4:
+                    q.display();
+                    break;
+                case 5:
+                    System.exit(0);
+                default:
+                    System.out.println("Invalid Choice");
+            }
+        }
+    }
+}
+op
+1.Push
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+1
+Enter Element 
+20
+20 inserted
+1.Push
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+1
+Enter Element 
+50
+50 inserted
+1.Push
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+1
+Enter Element 
+30
+30 inserted
+1.Push
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+1
+Enter Element 
+55
+55 inserted
+1.Push
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+2
+Deleted 20
+1.Push
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+2
+Deleted 50
+1.Push
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+Enter the choice
+4
+false
+1.Push
+2.Pop
+3.Peek
+4.Empty
+5.Exit
+check weather stack is palindrome or not
+
+
+
+
+
+
+
+
+
+
